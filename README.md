@@ -50,3 +50,11 @@ O objetivo não é simular trabalho elétrico real nem instruir o usuário a faz
 - [ ] Integração com WhatsApp validada.
 
 **Observação:** “Zoom Segurança” é nome provisório adotado nos encontros de planejamento; identidade comercial, número de WhatsApp e domínio precisam de confirmação. Não há aplicativo pronto ou modelo 3D animado incluído neste pacote; o material é a base documental para execução.
+
+## Painel de colaboração da equipe
+
+- [Central de ideias e decisões](https://github.com/LucasCerqueiraNascimento/Zoom-seguran-a-3D/issues/1)
+- [Painel de tarefas e problemas](https://github.com/LucasCerqueiraNascimento/Zoom-seguran-a-3D/issues)
+- [Guia de trabalho para as IAs](docs/PAINEL-DA-EQUIPE.md)
+
+As ferramentas **não conversam entre si automaticamente**: cada IA ou colaborador precisa ter acesso e ser acionado para ler, comentar e revisar os tópicos.
